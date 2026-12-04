@@ -20,6 +20,21 @@ The fictional incident illustrates why hazardous consignments need verified dest
 
 The herbicide connection is especially striking: real Agent Orange contained TCDD contamination, and public concern about exposed veterans grew during the late 1970s and early 1980s. [2] The film appeared in 1985. This is historical context, not proof that the filmmakers intended an Agent Orange allegory. The fictional Trioxin and real TCDD are different substances.
 
+## The science of Tarman
+
+Could a body retain recognizable features after years inside a sealed drum? Forensic research suggests that preservation is possible under certain conditions, but the film does not establish enough about temperature, moisture or chemistry to predict the condition of the remains.
+
+Adipocere, sometimes called grave wax, forms from decomposing body fat. Moisture and limited oxygen can favor its formation, and it can slow further tissue breakdown. It is typically waxy or soap-like, not the black tar depicted in the film. Its presence cannot reliably establish time since death. [4–6]
+
+Preservation is not survival: retained anatomical structures do not imply functioning nerves, muscles or consciousness. Tarman's movement and speech remain fictional. Nor can we infer that real TCDD would produce his appearance.
+
+The institutional lesson is to treat unidentified contaminated remains with dignity and refer their management to qualified hazardous-materials and mortuary personnel. A sealed container is not proof of safety.
+
+Forensic references (abstracts reviewed December 3, 2026; full-text appraisal pending):
+- [4] Ubelaker and Zarenko (2011). https://pubmed.ncbi.nlm.nih.gov/21185137/
+- [5] Magni et al. (2021). https://pubmed.ncbi.nlm.nih.gov/33596512/
+- [6] Rothschild et al. (1996). https://pubmed.ncbi.nlm.nih.gov/8908987/
+
 ## The real danger
 
 Dioxins are persistent pollutants. TCDD, or 2,3,7,8-tetrachlorodibenzo-p-dioxin, is a particularly toxic member of this family. It is not the movie's fictional substance. We have not established any intentional connection between the two.
