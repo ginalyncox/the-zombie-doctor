@@ -1,0 +1,3 @@
+# Editorial standards
+
+Separate plot, documented historical facts, established science, plausible hypotheses, speculation and unresolved claims. Verify primary sources directly; record URL, date, relevant passage, limitations and review status. Never infer actual exposure or causation from a fictional analogy. Respect victims and distinguish dramatization from records. Avoid sensationalizing real harm. Disclose AI assistance and obtain qualified review of technical claims before publication. Do not imply medical credentials or provide individualized diagnoses. Correct errors transparently. Use original commentary and appropriately licensed media.
