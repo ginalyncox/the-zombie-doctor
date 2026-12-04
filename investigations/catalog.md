@@ -1,4 +1,4 @@
-# Investigation catalog v0.2
+# Investigation catalog v0.3
 
 All entries are proposed educational investigations, not verified findings. ZD-001, ZD-030, ZD-031, ZD-033 and ZD-034 have drafts; all others are planned. IDs are stable. Fiction is a prompt, not evidence. Historical cases require independent primary-source verification.
 
@@ -36,9 +36,13 @@ All entries are proposed educational investigations, not verified findings. ZD-0
 | ZD-030 | Agent Orange | Vietnam War era | Historical case | Toxic | How can exposure records and assistance systems improve? | Draft |
 | ZD-031 | Seveso | 1976 | Historical case | Toxic | How can industrial incident response and follow-up improve? | Draft |
 | ZD-032 | Times Beach | 1980s | Historical case | Toxic | How can remediation and community assistance improve? | Planned |
-
 | ZD-033 | Erin Brockovich / Hinkley | 2000 / historical case | Dramatization | The People's Investigators | How can community evidence and remediation records be connected? | Draft |
 | ZD-034 | West Lake / Bridgeton / Atomic Homefront | 1973 onward / 2017 film | Historical case / documentary | The Manhattan Project's Legacy | How can overlapping environmental hazards be monitored? | Draft |
+| ZD-035 | Bikini Atoll | 1946–1958 | Historical case | Paradise Contaminated | Testing, displacement and resettlement | Planned |
+| ZD-036 | Enewetak Atoll | 1948–1958 and aftermath | Historical case | Paradise Contaminated | Waste containment and monitoring | Planned |
+| ZD-037 | Rongelap Atoll | 1954 and aftermath | Historical case | Paradise Contaminated | Fallout exposure and research ethics | Planned |
+| ZD-038 | Moruroa and Fangataufa | 1966–1996 | Historical case | Paradise Contaminated | Testing, exposure assessment and compensation | Planned |
+| ZD-039 | Kiritimati | 1950s–1960s | Historical case | Paradise Contaminated | Civilian and military exposure recognition | Planned |
 
 [Thematic collections](collections.md)
 
