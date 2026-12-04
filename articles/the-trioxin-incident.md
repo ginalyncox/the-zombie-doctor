@@ -6,6 +6,20 @@ Editorial draft — December 3, 2026. AI-assisted; independent scientific review
 
 Horror imagines disasters that escape our control. In The Return of the Living Dead (1985), the fictional chemical 2-4-5 Trioxin provides the premise for a zombie outbreak. Real toxicology offers no evidence that chemicals can reanimate the dead. But the idea of contamination that outlasts an incident is worth investigating.
 
+## The disaster before the disaster
+
+Frank's account places the fictional original spill in 1969 at a Pittsburgh VA hospital. A chemical being developed by Darrow Chemical for the Army reached the morgue. Frank tentatively describes its intended use as spraying marijuana. The Army removed contaminated soil and remains, but a transportation error sent the remains to the warehouse instead of the contractor. This is dialogue within a horror film, not a documented historical VA incident. [3]
+
+Tarman may therefore be a deceased veteran, but the film does not establish his identity or service record. His story invites a question about the dignity of human remains and institutional responsibility, not a claim about an actual veteran.
+
+## The logistics failure
+
+The fictional incident illustrates why hazardous consignments need verified destinations, documented custody, authorized storage and escalation of discrepancies. A receiving facility should not be left responsible for an unidentified hazardous consignment. These are proposed safeguards, not findings of actual military misconduct.
+
+## From fiction to real history
+
+The herbicide connection is especially striking: real Agent Orange contained TCDD contamination, and public concern about exposed veterans grew during the late 1970s and early 1980s. [2] The film appeared in 1985. This is historical context, not proof that the filmmakers intended an Agent Orange allegory. The fictional Trioxin and real TCDD are different substances.
+
 ## The real danger
 
 Dioxins are persistent pollutants. TCDD, or 2,3,7,8-tetrachlorodibenzo-p-dioxin, is a particularly toxic member of this family. It is not the movie's fictional substance. We have not established any intentional connection between the two.
@@ -34,5 +48,6 @@ The fictional disaster ends when the credits roll. Real environmental contaminat
 
 1. WHO. Dioxins. August 11, 2026. https://www.who.int/news-room/fact-sheets/detail/dioxins-and-their-effects-on-human-health
 2. NIEHS. Dioxins. Last reviewed March 6, 2026. https://www.niehs.nih.gov/health/topics/agents/dioxins
+3. Third-party dialogue transcript, The Return of the Living Dead (1985), opening warehouse conversation. https://transcripts.foreverdreaming.org/viewtopic.php?t=38615
 
-Both pages directly inspected December 3, 2026. Educational summaries, not a systematic review. Film premise not independently checked against a viewing or primary film source. Historical companion cases excluded until verified. Not medical advice. No publication approval or expert review implied.
+WHO and NIEHS pages retrieved December 3, 2026. Opening dialogue checked against a third-party transcript, not the finished film. Educational summaries, not a systematic review. Film premise not independently checked against a viewing or primary film source. Historical companion cases excluded until verified. Not medical advice. No publication approval or expert review implied.
