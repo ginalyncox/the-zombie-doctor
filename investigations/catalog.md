@@ -1,6 +1,6 @@
-# Investigation catalog v0.1
+# Investigation catalog v0.2
 
-All entries are proposed educational investigations, not verified findings. ZD-001 has a draft; all others are planned. IDs are stable. Fiction is a prompt, not evidence. Historical cases require independent primary-source verification.
+All entries are proposed educational investigations, not verified findings. ZD-001, ZD-030, ZD-031, ZD-033 and ZD-034 have drafts; all others are planned. IDs are stable. Fiction is a prompt, not evidence. Historical cases require independent primary-source verification.
 
 | ID | Subject | Year / period | Medium | Collection | Systems question | Status |
 |---|---|---|---|---|---|---|
@@ -33,9 +33,14 @@ All entries are proposed educational investigations, not verified findings. ZD-0
 | ZD-027 | The Last of Us | 2023 | TV | Contagion | How can emerging fungal disease surveillance improve? | Planned |
 | ZD-028 | Godzilla | 1954 | Film | Atomic | How does cinema communicate nuclear fears? | Planned |
 | ZD-029 | Silent Spring | 1962 | Book | Ecological | How can environmental evidence inform prevention? | Planned |
-| ZD-030 | Agent Orange | Vietnam War era | Historical case | Toxic | How can exposure records and assistance systems improve? | Planned |
-| ZD-031 | Seveso | 1976 | Historical case | Toxic | How can industrial incident response and follow-up improve? | Planned |
+| ZD-030 | Agent Orange | Vietnam War era | Historical case | Toxic | How can exposure records and assistance systems improve? | Draft |
+| ZD-031 | Seveso | 1976 | Historical case | Toxic | How can industrial incident response and follow-up improve? | Draft |
 | ZD-032 | Times Beach | 1980s | Historical case | Toxic | How can remediation and community assistance improve? | Planned |
+
+| ZD-033 | Erin Brockovich / Hinkley | 2000 / historical case | Dramatization | The People's Investigators | How can community evidence and remediation records be connected? | Draft |
+| ZD-034 | West Lake / Bridgeton / Atomic Homefront | 1973 onward / 2017 film | Historical case / documentary | The Manhattan Project's Legacy | How can overlapping environmental hazards be monitored? | Draft |
+
+[Thematic collections](collections.md)
 
 ## Priorities
 Complete ZD-001 first, with ZD-030–032 as independently sourced companion cases. Then ZD-002 and ZD-003. Avoid treating dramatizations as historical records. Record exact edition, sources, claim verification and expert review before publication.
